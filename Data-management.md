@@ -6,4 +6,4 @@
 > Further readings:
 > * [Module 1](https://datatree.org.uk/pluginfile.php/5951/mod_resource/content/3/resources_data_ethics_links.pdf) - data ethics and environmental science (requires login to data tree for access)
 
-[MANTRA](https://mantra.edina.ac.uk/): Free online course for those who manage digital data as part of their research project, offered by UoEdinburgh
+[MANTRA](https://mantra.edina.ac.uk/): Free online course for those who manage digital data as part of their research project, offered by UoEdinburgh. Focus on data management and data handling. 
