@@ -5,7 +5,6 @@
 * [[Research methods]]
 * [[Data management]]
 * [[Coding and design]]
-* [[General R materials]]
 * [[Data analysis]]
 * [[Data visualisation]]
 * [[Academic publishing]]
