@@ -4,3 +4,7 @@
 
 * [Literaturverwaltung mit Zotero](https://www.youtube.com/watch?v=PqQp_oUUY5w): Deutsch, Simon Meier
 * [Collecting, organizing and citing scientific literature - an intro to Zotero](https://speakerdeck.com/markding/collecting-organizing-and-citing-scientific-literature-an-intro-to-zotero): English, Mark Dingemanse
+
+## Frameworks on dealing with data
+* [Austin Principles](https://site.uit.no/linguisticsdatacitation/austinprinciples/): Principles on the importance of data and data citation
+* [Tromsø Recommendations](https://doi.org/10.15497/rda00040): Provides guidance for citing linguistic data in publications to researchers, academic publishers and resource providers.
