@@ -1,6 +1,6 @@
 # Publication
 
-## Open access topics
+## Open access publishing
 
 [FAIR Open Access Principles](https://www.lingoa.eu/about/mission/)
 
