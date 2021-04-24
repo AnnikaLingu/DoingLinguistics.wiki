@@ -6,4 +6,4 @@
 
 [Rights Retention Strategy](https://www.coalition-s.org/the-RRS-and-publisher-equivocation-an-open-letter-to-researchers/)
 
-[The rights and permissions disaster](https://www.frank-m-richter.de/freescienceblog/2015/11/03/the-rights-and-permissions-disaster/)
+[The rights and permissions disaster](https://www.frank-m-richter.de/freescienceblog/2015/11/03/the-rights-and-permissions-disaster/): Blog article describing publication process regarding rights and permission
