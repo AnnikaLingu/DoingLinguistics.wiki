@@ -12,4 +12,4 @@
 ## Frameworks on dealing with data
 [Austin Principles](https://site.uit.no/linguisticsdatacitation/austinprinciples/): Principles on the importance of data and data citation
 
-[Tromsø Recommendations](doi.org/10.15497/rda00040): Provides guidance for citing linguistic data in publications to researchers, academic publishers and resource providers.
+[Tromsø Recommendations](https://doi.org/10.15497/rda00040): Provides guidance for citing linguistic data in publications to researchers, academic publishers and resource providers.
