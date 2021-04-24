@@ -1,4 +1,4 @@
-# Welcome to the Learninginprogress wiki!
+# Welcome to the DoingLinguistics wiki!
 
 ## Table of contents
 
