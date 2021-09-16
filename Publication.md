@@ -11,3 +11,7 @@
 ## Translation grants
 
 DFG-grant for translation of dissertations
+
+## Giving talks
+
+[Giving talks](https://drive.google.com/file/d/13efH6iA6toPtJ91KBt_QCeAyQBcSN7SA/view): Slide deck on academic talks
