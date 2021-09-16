@@ -14,3 +14,7 @@
 ## Peer review
 
 [Peer review](https://drive.google.com/file/d/1g7VSbUkF9wBszcjHCeZlGHoHqUqYfDC0/view): Slide deck on peer review
+
+## LaTeX
+
+[LaTeX](https://drive.google.com/file/d/1X7pp1FXT53Zk-VDWAXggUM7uWjd7VMou/view): Slides on a workshop for semi-advanced LaTeX users with useful hints and some ideas around macros
