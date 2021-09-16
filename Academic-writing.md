@@ -10,3 +10,7 @@
 [Austin Principles](https://site.uit.no/linguisticsdatacitation/austinprinciples/): Principles on the importance of data and data citation
 
 [Tromsø Recommendations](https://doi.org/10.15497/rda00040): Provides guidance for citing linguistic data in publications to researchers, academic publishers and resource providers.
+
+## Peer review
+
+[Peer review](https://drive.google.com/file/d/1g7VSbUkF9wBszcjHCeZlGHoHqUqYfDC0/view): Slide deck on peer review
