@@ -1,6 +1,4 @@
-# Data analysis
-
-## Online courses
+# Online courses
 
 * [PsyTeachR](https://psyteachr.github.io/): Materials for stats with R courses from the University of Glasgow
 * [Bayesian statistics](https://vasishth.github.io/IntroductionBayes/): Materials from SMLP2019, provided as further resources for EMLAR2021 course - Shravan Vasishth
