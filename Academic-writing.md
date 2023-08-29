@@ -15,7 +15,7 @@
 
 # LaTeX
 
-[LaTeX](https://drive.google.com/file/d/1X7pp1FXT53Zk-VDWAXggUM7uWjd7VMou/view): Slides on a workshop for semi-advanced LaTeX users with useful hints and some ideas around macros
+[LaTeX](https://drive.google.com/file/d/1X7pp1FXT53Zk-VDWAXggUM7uWjd7VMou/view): Slides on a workshop for semi-advanced LaTeX users with useful hints and some ideas around macros by Dan Larremore
 
 # Writing resources
 
