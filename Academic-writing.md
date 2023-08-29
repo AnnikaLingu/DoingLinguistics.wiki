@@ -16,3 +16,9 @@
 # LaTeX
 
 [LaTeX](https://drive.google.com/file/d/1X7pp1FXT53Zk-VDWAXggUM7uWjd7VMou/view): Slides on a workshop for semi-advanced LaTeX users with useful hints and some ideas around macros
+
+# Writing resources
+
+[OpenAcademics](https://www.oacommunity.org/): A community driven website collecting resources for academic writing
+
+[Purdue Online Writing Lab](https://owl.purdue.edu/owl/index.html): Writing resources and info on MLA guidelines
