@@ -11,7 +11,7 @@
 
 # Peer review
 
-[Peer review](https://drive.google.com/file/d/1g7VSbUkF9wBszcjHCeZlGHoHqUqYfDC0/view): Slide deck on peer review
+[Peer review](https://drive.google.com/file/d/1g7VSbUkF9wBszcjHCeZlGHoHqUqYfDC0/view): Slide deck on peer review by Dan Larremore
 
 # LaTeX
 
