@@ -22,3 +22,5 @@
 [OpenAcademics](https://www.oacommunity.org/): A community driven website collecting resources for academic writing
 
 [Purdue Online Writing Lab](https://owl.purdue.edu/owl/index.html): Writing resources and info on MLA guidelines
+
+[APA Journal Article Reporting Standards](https://apastyle.apa.org/jars): APA based reporting standards, organised by quantitative, qualitative and mixed methods 
