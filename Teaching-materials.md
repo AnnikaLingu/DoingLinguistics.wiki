@@ -14,6 +14,8 @@
 
 [GradSchool Soul Collective Podcast](https://www.soulcollectivepodcast.com/): Guidance for Black and Brown graudate students to position them for academic and professional success (Elissa Frazier, the gradWELL).
 
+[Leaving Academia](https://leavingacademia.de/podcast/): Interviews mit Menschen, die das Wissenschaftssystem nach dem Doktor verlassen haben und ihre Karriere außerhalb der Wissenschaft (auf deutsch; Dr. Sandra Jansen).
+
 [Office Hours: Career Paths for PhDs](https://app.kajabi.com/podcasts/2147575921/feed): Interviews with people who transitioned from academia to industry after their PhDs.
 
 [PhD pending](https://anchor.fm/phdpendingpod): Discussions on what it means to be a PhD in the humanities (Anne Mahler, Bristol University)
