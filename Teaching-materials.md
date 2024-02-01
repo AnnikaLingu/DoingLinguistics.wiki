@@ -10,25 +10,37 @@
 
 ## Academia
 
-[The PhD Life Coach](https://www.thephdlifecoach.com/podcast): Podcast on academic careers and the challenges of academia (Dr. Vicky Burns, former prof at Uni Birmingham).
+[>reboot academia](https://wp.lancs.ac.uk/enclair/about/): Interviews und Gespräche für innovative Forschung und Lehre (auf deutsch; Heidi Seibold)
 
-[You've got this](https://www.drkatielinder.com/ygt/): Podcast on strategies for navigating an academic career (Dr. Katie Linder, Associate Vice Chancellor for Academic Innovation and Strategy, University of Denver, Colorado).
+[GradSchool Soul Collective Podcast](https://www.soulcollectivepodcast.com/): Guidance for Black and Brown graudate students to position them for academic and professional success (Elissa Frazier, the gradWELL).
 
 [Office Hours: Career Paths for PhDs](https://app.kajabi.com/podcasts/2147575921/feed): Interviews with people who transitioned from academia to industry after their PhDs.
 
-[>reboot academia](https://wp.lancs.ac.uk/enclair/about/): Interviews und Gespräche für innovative Forschung und Lehre (auf deutsch; Heidi Seibold)
+[PhD pending](https://anchor.fm/phdpendingpod): Discussions on what it means to be a PhD in the humanities (Anne Mahler, Bristol University)
+
+[The PhD Life Coach](https://www.thephdlifecoach.com/podcast): Podcast on academic careers and the challenges of academia (Dr. Vicky Burns, former prof at Uni Birmingham).
 
 [The Professor Is In](https://theprofessorisin.com/podcast/): Guidance around doing a PhD, grad school, job market, careers in academia and industry (Dr. Karen L. Kelsky).
 
+[The struggling scientists](https://thestrugglingscientists.com/podcast/): Academia, research, studying at university and much more from a Dutch perspective but in English.
+
+[You've got this](https://www.drkatielinder.com/ygt/): Podcast on strategies for navigating an academic career (Dr. Katie Linder, Associate Vice Chancellor for Academic Innovation and Strategy, University of Denver, Colorado).
+
 ## Linguistics and language
+
+[Annotated](https://audio.com/annotated): Interviews with (undergraduate) authors of papers published in JoULAB.
 
 [en clair](https://wp.lancs.ac.uk/enclair/about/): Forensic linguistics with historical cases.
 
 [Grammar Girl](https://www.quickanddirtytips.com/grammar-girl/): Podcast on the English language, with tips around writing and grammar.
 
+[Lingthusiasm](https://lingthusiasm.com/): Conversations about linguistics between the hosts or with guests (Lauren Gawne and Gretchen McCulloch).
+
 [New Books in Language](https://feeds.megaphone.fm/LIT7632558716): Interviews with linguists and language researchers about their books.
 
-[Think Fast, Talk Smart](https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast): Interviews with well-known communicators and academics on topics around (business) communication (Matt Abrahams, Lecturer in Organizational Behaviour, Stanford School of Business)
+[Think Fast, Talk Smart](https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast): Interviews with well-known communicators and academics on topics around (business) communication (Matt Abrahams, Lecturer in Organizational Behaviour, Stanford School of Business).
+
+[Words for granted](https://wordsforgranted.libsyn.com/podcast): Etymology of words and phrases (Ray Belli).
 
 ## Data Science
 
