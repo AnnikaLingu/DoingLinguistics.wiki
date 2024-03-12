@@ -24,3 +24,7 @@
 [Purdue Online Writing Lab](https://owl.purdue.edu/owl/index.html): Writing resources and info on MLA guidelines
 
 [APA Journal Article Reporting Standards](https://apastyle.apa.org/jars): APA based reporting standards, organised by quantitative, qualitative and mixed methods 
+
+# AI, writing and teaching
+
+[KI in der Bildung](https://portal.uni-koeln.de/digital-education/ki-in-der-bildung): Tool tips collected by the University of Cologne (German)
