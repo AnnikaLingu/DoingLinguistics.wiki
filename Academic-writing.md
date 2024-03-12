@@ -27,4 +27,4 @@
 
 # AI, writing and teaching
 
-[KI in der Bildung](https://portal.uni-koeln.de/digital-education/ki-in-der-bildung): Tool tips collected by the University of Cologne (German)
+[KI in der Bildung](https://portal.uni-koeln.de/digital-education/ki-in-der-bildung): Deutsch, Tool tips collected by the University of Cologne
