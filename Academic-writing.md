@@ -1,3 +1,7 @@
+# Writing, writing, writing
+
+[Generative Writing](https://handbook.zaposa.com/articles/generative-writing/): A technique to produce lots of writing and how to structure it into papers, English, Eleanor C. Sayre
+
 # Literature management
 
 [Literaturverwaltung mit Zotero](https://www.youtube.com/watch?v=PqQp_oUUY5w): Deutsch, Simon Meier
