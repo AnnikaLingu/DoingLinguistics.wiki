@@ -6,6 +6,10 @@
 
 [Methodenvideos - XLingLab](https://xlinc.phil-fak.uni-koeln.de/ueber-uns/methodenvideos): Videos about a range of research methods used at the Experimental Linguistics Lab at the University of Cologne (in German)
 
+# Blogs
+
+[Katja Politt](https://katjapolitt.wordpress.com/blog/): Personal blog by Katja Politt on topics around higher education, teaching methods, academic writing, etc.
+
 # Podcasts
 
 ## Academia
