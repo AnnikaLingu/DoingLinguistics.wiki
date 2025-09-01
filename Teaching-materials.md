@@ -16,22 +16,6 @@
 
 [>reboot academia](https://wp.lancs.ac.uk/enclair/about/): Interviews und Gespräche für innovative Forschung und Lehre (auf deutsch; Heidi Seibold)
 
-[GradSchool Soul Collective Podcast](https://www.soulcollectivepodcast.com/): Guidance for Black and Brown graudate students to position them for academic and professional success (Elissa Frazier, the gradWELL).
-
-[Leaving Academia](https://leavingacademia.de/podcast/): Interviews mit Menschen, die das Wissenschaftssystem nach dem Doktor verlassen haben und ihre Karriere außerhalb der Wissenschaft (auf deutsch; Dr. Sandra Jansen).
-
-[Office Hours: Career Paths for PhDs](https://app.kajabi.com/podcasts/2147575921/feed): Interviews with people who transitioned from academia to industry after their PhDs.
-
-[PhD pending](https://anchor.fm/phdpendingpod): Discussions on what it means to be a PhD in the humanities (Anne Mahler, Bristol University)
-
-[The PhD Life Coach](https://www.thephdlifecoach.com/podcast): Podcast on academic careers and the challenges of academia (Dr. Vicky Burns, former prof at Uni Birmingham).
-
-[The Professor Is In](https://theprofessorisin.com/podcast/): Guidance around doing a PhD, grad school, job market, careers in academia and industry (Dr. Karen L. Kelsky).
-
-[The struggling scientists](https://thestrugglingscientists.com/podcast/): Academia, research, studying at university and much more from a Dutch perspective but in English.
-
-[You've got this](https://www.drkatielinder.com/ygt/): Podcast on strategies for navigating an academic career (Dr. Katie Linder, Associate Vice Chancellor for Academic Innovation and Strategy, University of Denver, Colorado).
-
 ## Linguistics and language
 
 [Annotated](https://audio.com/annotated): Interviews with (undergraduate) authors of papers published in JoULAB.
@@ -49,8 +33,6 @@
 [Words for granted](https://wordsforgranted.libsyn.com/podcast): Etymology of words and phrases (Ray Belli).
 
 ## Data Science
-
-[Becoming a Data Scientist](https://www.becomingadatascientist.com/category/podcast/): Interviews and reports from events in the field of data science (Renee M. P. Teate).
 
 [Tidy Tuesday](https://www.tidytuesday.com/episodes): Data analysis challenges using the tidyverse in R (Jon Harmon).
 
