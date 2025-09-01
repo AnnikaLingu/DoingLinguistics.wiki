@@ -4,6 +4,14 @@
 
 # Podcasts
 
+## PhD and grad school
+
+[PhD pending](https://anchor.fm/phdpendingpod): Discussions on what it means to be a PhD in the humanities (Anne Mahler, Bristol University)
+
+[The struggling scientists](https://thestrugglingscientists.com/podcast/): Academia, research, studying at university and much more from a Dutch perspective but in English.
+
+[GradSchool Soul Collective Podcast](https://www.soulcollectivepodcast.com/): Guidance for Black and Brown graduate students to position them for academic and professional success (Elissa Frazier, the gradWELL).
+
 ## Academic careers
 
 [The PhD Life Coach](https://www.thephdlifecoach.com/podcast): Podcast on academic careers and the challenges of academia (Dr. Vicky Burns, former prof at Uni Birmingham).
@@ -16,9 +24,12 @@
 
 ## Non-academic careers
 
+[Leaving Academia](https://leavingacademia.de/podcast/): Interviews mit Menschen, die das Wissenschaftssystem nach dem Doktor verlassen haben und ihre Karriere außerhalb der Wissenschaft (auf deutsch; Dr. Sandra Jansen).
 
 ## Data Science
 
 [Becoming a Data Scientist](https://www.becomingadatascientist.com/category/podcast/): Interviews and reports from events in the field of data science (Renee M. P. Teate).
+
+[Women In Data Science](https://www.widsworldwide.org/get-inspired/podcasts/): Interviews with women in data science (Margot Gerritsen, Stanford University, and Chisoo Lyons, Chief Program Director at WiDS).
 
 # Books
