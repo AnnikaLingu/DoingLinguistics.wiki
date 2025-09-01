@@ -1,12 +1,14 @@
 # Blogs
 
-[PostGradual: The PhD Careers Blog](https://phd-careers.co.uk/): Blog and other materials around post-PhD careers
+[PostGradual: The PhD Careers Blog](https://phd-careers.co.uk/): Blog and other materials around post-PhD careers (Hollz Prescott).
+
+[Coachingzonen Wissenschaft](https://coachingzonen-wissenschaft.de/): Blog und andere Materialien für Promovierende und ihre Betreuer, sowie Informationen zu wissenschaftlichen Karrieren.
 
 # Podcasts
 
 ## PhD and grad school
 
-[PhD pending](https://anchor.fm/phdpendingpod): Discussions on what it means to be a PhD in the humanities (Anne Mahler, Bristol University)
+[PhD pending](https://anchor.fm/phdpendingpod): Discussions on what it means to be a PhD in the humanities (Anne Mahler, Bristol University).
 
 [The struggling scientists](https://thestrugglingscientists.com/podcast/): Academia, research, studying at university and much more from a Dutch perspective but in English.
 
@@ -33,3 +35,5 @@
 [Women In Data Science](https://www.widsworldwide.org/get-inspired/podcasts/): Interviews with women in data science (Margot Gerritsen, Stanford University, and Chisoo Lyons, Chief Program Director at WiDS).
 
 # Books
+
+Müller, Mirjam. 2017. Promotion - Postdoc - Professur: Karriereplanung in der Wissenschaft. 2. aktualisierte Auflage. Frankfurt am Main New York: Campus Verlag.
