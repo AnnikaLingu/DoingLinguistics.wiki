@@ -14,7 +14,7 @@
 
 ## Academia
 
-[>reboot academia](https://wp.lancs.ac.uk/enclair/about/): Interviews und Gespräche für innovative Forschung und Lehre (auf deutsch; Heidi Seibold)
+[>reboot academia](https://wp.lancs.ac.uk/enclair/about/): Interviews und Gespräche für innovative Forschung und Lehre (auf Deutsch; Heidi Seibold)
 
 ## Linguistics and language
 
@@ -32,6 +32,8 @@
 
 [Words for granted](https://wordsforgranted.libsyn.com/podcast): Etymology of words and phrases (Ray Belli).
 
+[tuwort](https://www.tuwort.com/): Linguistikpodkast über Sprache, Kultur, Gesellschaft und Politik (auf Deutsch; Sandra Hansen, Joachim Scharloth, Noah Bubenhofer).
+
 ## Data Science
 
 [Tidy Tuesday](https://www.tidytuesday.com/episodes): Data analysis challenges using the tidyverse in R (Jon Harmon).
@@ -40,10 +42,10 @@
 
 ## Other stuff
 
-[Hörsaal](https://www.deutschlandfunknova.de/podcasts/download/hoersaal-der-podcast): Programm von Deutschlandfunk Nova, Vorlesungen aus verschiedenen Kontexten und Disziplinen im Podcast/Radio-Format.
+[Hörsaal](https://www.deutschlandfunknova.de/podcasts/download/hoersaal-der-podcast): Programm von Deutschlandfunk Nova, Vorlesungen aus verschiedenen Kontexten und Disziplinen im Podcast/Radio-Format (auf Deutsch).
 
-[ECONtribute](https://econtribute.de/econtribute-podcast/): Wirtschaftspodcast aus der Universität zu Köln (auf deutsch; Carolin Jackermeier)
+[ECONtribute](https://econtribute.de/econtribute-podcast/): Wirtschaftspodcast aus der Universität zu Köln (auf Deutsch; Carolin Jackermeier)
 
-[HerStory](https://herstorypod.de/): Geschichten von Frauen und queeren Personen aus der Geschichte (auf deutsch; Jasmin Lörchner)
+[HerStory](https://herstorypod.de/): Geschichten von Frauen und queeren Personen aus der Geschichte (auf Deutsch; Jasmin Lörchner)
 
 [Wissenschafts Podcasts](https://wissenschaftspodcasts.de/): Sammelseite mit Podcasts mit dem primären Ziel "Wissensvermittlung".
