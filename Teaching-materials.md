@@ -1,20 +1,20 @@
 # Online courses
 
-[PsyTeachR](https://psyteachr.github.io/): Materials for stats with R courses from the University of Glasgow
+[PsyTeachR](https://psyteachr.github.io/): Materials for stats with R courses from the University of Glasgow.
 
-[Coding Club Tutorials](https://ourcodingclub.github.io/tutorials.html): Tutorials for all sorts of data science topics
+[Coding Club Tutorials](https://ourcodingclub.github.io/tutorials.html): Tutorials for all sorts of data science topics.
 
-[Methodenvideos - XLingLab](https://xlinc.phil-fak.uni-koeln.de/ueber-uns/methodenvideos): Videos about a range of research methods used at the Experimental Linguistics Lab at the University of Cologne (in German)
+[Methodenvideos - XLingLab](https://xlinc.phil-fak.uni-koeln.de/ueber-uns/methodenvideos): Videos about a range of research methods used at the Experimental Linguistics Lab at the University of Cologne (in German/auf Deutsch).
 
 # Blogs
 
-[Katja Politt](https://katjapolitt.wordpress.com/blog/): Personal blog by Katja Politt on topics around higher education, teaching methods, academic writing, etc. (auf Deutsch).
+[Katja Politt](https://katjapolitt.wordpress.com/blog/): Personal blog by Katja Politt on topics around higher education, teaching methods, academic writing, etc. (in German/auf Deutsch).
 
 # Podcasts
 
 ## Academia
 
-[>reboot academia](https://wp.lancs.ac.uk/enclair/about/): Interviews und Gespräche für innovative Forschung und Lehre (auf Deutsch; Heidi Seibold)
+[>reboot academia](https://wp.lancs.ac.uk/enclair/about/): Interviews and conversations about innovative approaches to teaching and research (in German/auf Deutsch; Heidi Seibold).
 
 ## Linguistics and language
 
@@ -32,7 +32,7 @@
 
 [Words for granted](https://wordsforgranted.libsyn.com/podcast): Etymology of words and phrases (Ray Belli).
 
-[tuwort](https://www.tuwort.com/): Linguistikpodkast über Sprache, Kultur, Gesellschaft und Politik (auf Deutsch; Sandra Hansen, Joachim Scharloth, Noah Bubenhofer).
+[tuwort](https://www.tuwort.com/): Podcast about language, culture, society and politics (in German/auf Deutsch; Sandra Hansen, Joachim Scharloth, Noah Bubenhofer).
 
 ## Data Science
 
@@ -42,10 +42,10 @@
 
 ## Other stuff
 
-[Hörsaal](https://www.deutschlandfunknova.de/podcasts/download/hoersaal-der-podcast): Programm von Deutschlandfunk Nova, Vorlesungen aus verschiedenen Kontexten und Disziplinen im Podcast/Radio-Format (auf Deutsch).
+[Hörsaal](https://www.deutschlandfunknova.de/podcasts/download/hoersaal-der-podcast): Programme of Deutschlandfunk Nova, lectures from different contexts and disciplines as a podcast/radio format (in German/auf Deutsch).
 
-[ECONtribute](https://econtribute.de/econtribute-podcast/): Wirtschaftspodcast aus der Universität zu Köln (auf Deutsch; Carolin Jackermeier)
+[ECONtribute](https://econtribute.de/econtribute-podcast/): Podcast about economic sciences from the ECONtribute research cluster (in German/auf Deutsch; Carolin Jackermeier).
 
-[HerStory](https://herstorypod.de/): Geschichten von Frauen und queeren Personen aus der Geschichte (auf Deutsch; Jasmin Lörchner)
+[HerStory](https://herstorypod.de/): Stories about women and queer people from history (in German/auf Deutsch; Jasmin Lörchner).
 
-[Wissenschafts Podcasts](https://wissenschaftspodcasts.de/): Sammelseite mit Podcasts mit dem primären Ziel "Wissensvermittlung".
+[Wissenschafts Podcasts](https://wissenschaftspodcasts.de/): Collection of podcasts with the primary goal of spreading scientific knowledge.
