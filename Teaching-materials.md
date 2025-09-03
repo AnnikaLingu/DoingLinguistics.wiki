@@ -8,7 +8,7 @@
 
 # Blogs
 
-[Katja Politt](https://katjapolitt.wordpress.com/blog/): Personal blog by Katja Politt on topics around higher education, teaching methods, academic writing, etc.
+[Katja Politt](https://katjapolitt.wordpress.com/blog/): Personal blog by Katja Politt on topics around higher education, teaching methods, academic writing, etc. (auf Deutsch).
 
 # Podcasts
 
