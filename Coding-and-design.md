@@ -6,7 +6,7 @@
 
 [Intro to Github](https://ourcodingclub.github.io/tutorials/git/)
 
-[CodingClub](https://ourcodingclub.github.io/): Online self-paced learning materials for data management, analysis and visualisation (R, python, and other coding languages).
+[CodingClub](https://ourcodingclub.github.io/): Online self-learning materials for coding (R, python, and other programming languages) for data management, analysis and visualisation.
 
 # Sign language - dealing with visuo-manual information
 [envisionBox](https://envisionbox.org/index.html): Building Open Exchange (BOX) for learners of multimodal social signal processing and analyses. Platform to promote a community of learners and a culture of sharing knowledge and labor within fields that work with multimodal data to understand embodied minds in interaction and communication. Here you can learn new programming skills and routines that will help you qualify, process, analyze, and classify, multimodal data streams reflecting the diversity of ways that human and non-human animals communicate.
