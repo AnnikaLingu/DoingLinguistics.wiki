@@ -8,5 +8,5 @@
 
 # Methods collection
 * [Methoden-Koffer Podcast](https://www.methodenkoffer.info/): Podcast about research methods in the social sciences (in German/auf Deutsch).
-* [Kompass Open Science in Citizen Science](https://doi.org/10.5281/ZENODO.17802533): Brief introduction to open science terminology and sources (in German/auf Deutsch); Brink, W., Dörler, D., Heigl, F., Höhener, O., Müller, M., Rössel, J., Schauermann, E., Stämpfli, T., & Zumthurm, T. (2025). Kompass Open Data in Citizen Science—Eine Orientierung für Einsteiger*innen. https://doi.org/10.5281/ZENODO.17802533
+* [Kompass Open Science in Citizen Science](https://doi.org/10.5281/ZENODO.17802533): Brief introduction to open science terminology and sources (in German/auf Deutsch); Brink, W., Dörler, D., Heigl, F., Höhener, O., Müller, M., Rössel, J., Schauermann, E., Stämpfli, T., & Zumthurm, T. (2025). Kompass Open Data in Citizen Science—Eine Orientierung für Einsteiger*innen. DOI: 10.5281/ZENODO.17802533
 
