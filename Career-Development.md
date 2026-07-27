@@ -38,6 +38,8 @@
 
 [Women In Data Science](https://www.widsworldwide.org/get-inspired/podcasts/): Interviews with women in data science (Margot Gerritsen, Stanford University, and Chisoo Lyons, Chief Program Director at WiDS).
 
+[Tidy Tuesday](https://pocketcasts.com/podcast/tidy-tuesday/b6e16570-aabd-0137-fae7-0acc26574db2): Podcast series about the Tidy Tuesday challenges between 2019 and 2020. The challenges from that period are still available online ([https://github.com/rfordatascience/tidytuesday](https://github.com/rfordatascience/tidytuesday)), so this podcast could feed into some sort of project-based learning format on these challenges.
+
 # Books
 
 Müller, Mirjam. 2017. Promotion - Postdoc - Professur: Karriereplanung in der Wissenschaft. 2. aktualisierte Auflage. Frankfurt am Main New York: Campus Verlag.
