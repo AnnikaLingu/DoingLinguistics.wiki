@@ -30,6 +30,8 @@
 
 [Leaving Academia](https://leavingacademia.de/podcast/): Interviews mit Menschen, die das Wissenschaftssystem nach dem Doktor verlassen haben und ihre Karriere außerhalb der Wissenschaft (auf deutsch; Dr. Sandra Jansen).
 
+[Linguistics Careercast](https://www.linguisticscareercast.com/): Interviews with people who have a background in linguistics about their careers. Guests are at diverse career stages and work in relatively diverse but mainly tech-related fields.
+
 ## Data Science
 
 [Becoming a Data Scientist](https://www.becomingadatascientist.com/category/podcast/): Interviews and reports from events in the field of data science (Renee M. P. Teate).
