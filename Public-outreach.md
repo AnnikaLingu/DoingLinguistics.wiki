@@ -14,3 +14,4 @@
 
 [The Nature Based Therapy Podcast](https://thepodcastcollaborative.com/view/podcast_discovery_database/entry/12295/): Non-linguistic but nice example of a podcast in which researchers from a specific research consortium talk about their research and roles in the consortium.
 
+[Theory Neutral](https://www.youtube.com/@theoryneutralpodcast): Extremely nerdy podcast where the hosts discuss specific typological papers and grammars and try to tease apart theoretical assumptions and how they hold up to scrutiny.
