@@ -14,6 +14,8 @@
 
 [GradSchool Soul Collective Podcast](https://www.soulcollectivepodcast.com/): Guidance for Black and Brown graduate students to position them for academic and professional success (Elissa Frazier, the gradWELL).
 
+[Sachgrundaktivismus](https://sachgrundaktivismus.de/): Podcast about doing an PhD in the humanities in Germany and about academia in the German context in general by a struggling PhD student (Juliane Bienert), in German.
+
 ## Academic careers
 
 [The PhD Life Coach](https://www.thephdlifecoach.com/podcast): Podcast on academic careers and the challenges of academia (Dr. Vicky Burns, former prof at Uni Birmingham).
